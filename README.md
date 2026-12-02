@@ -19,11 +19,11 @@
   <a href="https://arxiv.org/abs/2611.34366">Paper</a> &nbsp;·&nbsp;
   <a href="https://huggingface.co/collections/JJHou1/contra-context-that-travels-6b0803475f61d1ce6059e938">Hugging Face</a> &nbsp;·&nbsp;
   <a href="#method">Method</a> &nbsp;·&nbsp;
-  <a href="#realcontextbench">RealContextBench</a> &nbsp;·&nbsp;
+  <a href="#recobench">RecoBench</a> &nbsp;·&nbsp;
   <a href="#results">Results</a>
 </p>
 
-| ConTEB | RealContextBench | Short-document indexing |
+| ConTEB | RecoBench | Short-document indexing |
 | :---: | :---: | :---: |
 | **85.25** | **66.92** | **7.74× faster** |
 
@@ -39,9 +39,9 @@ ConTra uses reinforcement learning (RL) to train Qwen3.5 models to write compact
   <img src="assets/contra-pipeline.svg" alt="Paper overview. Textual prefixes carry document context through embedding retrieval and reranking; contextual encoders supply original chunks to the reranker." width="100%">
 </p>
 
-## RealContextBench
+## RecoBench
 
-RealContextBench combines application collections with controlled context conditions. Each application collection forms a shared retrieval corpus, with original questions and gold chunks mapped from human-annotated answers or supporting evidence.
+RecoBench (Retrieval in Natural and Perturbed Contexts Benchmark) combines application collections with controlled context conditions. Each application collection forms a shared retrieval corpus, with original questions and gold chunks mapped from human-annotated answers or supporting evidence.
 
 | Collection | Domain | Queries | Documents | Chunks |
 | :--- | :--- | ---: | ---: | ---: |
@@ -63,7 +63,7 @@ The three NanoBEIR conditions keep queries, target chunks, and relevance annotat
 
 Reported macro-averaged **nDCG@10 after top-15 reranking** with Qwen3-Reranker-4B.
 
-| Method | ConTEB | RealContextBench |
+| Method | ConTEB | RecoBench |
 | :--- | ---: | ---: |
 | Qwen3-Embedding-4B, original text | 0.6483 | 0.6373 |
 | InSeNT | 0.6381 | 0.5291 |
@@ -79,7 +79,7 @@ Reported macro-averaged **nDCG@10 after top-15 reranking** with Qwen3-Reranker-4
 | **ConTra-2B** | **0.8525** | **0.6692** |
 | **ConTra-4B** | **0.8465** | **0.6669** |
 
-ConTEB averages eight tasks. RealContextBench averages five application collections and three NanoBEIR conditions. Contextual encoders supply original chunks to the reranker; prefix-based pipelines supply the prefix and original chunk.
+ConTEB averages eight tasks. RecoBench averages five application collections and three NanoBEIR conditions. Contextual encoders supply original chunks to the reranker; prefix-based pipelines supply the prefix and original chunk.
 
 ## Citation
 

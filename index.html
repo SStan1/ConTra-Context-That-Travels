@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="ConTra: Context That Travels. Project page for contextual retrieval via prefix generation, including RealContextBench and paper results.">
+  <meta name="description" content="ConTra: Context That Travels. Project page for contextual retrieval via prefix generation, including RecoBench and paper results.">
   <meta property="og:title" content="ConTra: Context That Travels">
   <link rel="canonical" href="https://sstan1.github.io/ConTra-Context-That-Travels/">
   <title>ConTra-Context-That-Travels</title>
@@ -322,7 +322,7 @@
           <small>ConTra-2B · reranked nDCG@10 × 100</small>
         </div>
         <div class="stat">
-          <strong>66.92</strong><span class="stat-label">RealContextBench</span>
+          <strong>66.92</strong><span class="stat-label">RecoBench</span>
           <small>ConTra-2B · reranked nDCG@10 × 100</small>
         </div>
         <div class="stat">
@@ -350,11 +350,11 @@
 
     <section class="section" id="benchmark" aria-labelledby="benchmark-heading">
       <div class="section-head">
-        <h2 id="benchmark-heading">RealContextBench</h2>
-        <p class="intro">Five application collections naturally mix self-contained and context-dependent passages. Each collection has a shared retrieval corpus with targets mapped from human-annotated answers or evidence.</p>
+        <h2 id="benchmark-heading">RecoBench</h2>
+        <p class="intro">RecoBench (Retrieval in Natural and Perturbed Contexts Benchmark) has five application collections that naturally mix self-contained and context-dependent passages. Each collection has a shared retrieval corpus with targets mapped from human-annotated answers or evidence.</p>
       </div>
       <div class="table-shell" tabindex="0" role="region" aria-label="Dataset sizes">
-        <table class="data-table"><caption class="sr-only">Sizes of RealContextBench application collections</caption>
+        <table class="data-table"><caption class="sr-only">Sizes of RecoBench application collections</caption>
         <thead>
           <tr><th scope="col">Collection</th><th scope="col">Domain</th><th scope="col" class="number">Queries</th><th scope="col" class="number">Docs</th><th scope="col" class="number">Chunks</th></tr>
         </thead>
@@ -388,7 +388,7 @@
       <div class="table-shell" tabindex="0" role="region" aria-label="Retrieval results">
         <table id="results-table"><caption class="sr-only">Macro-averaged results after reranking</caption>
         <thead>
-          <tr><th scope="col">Method</th><th scope="col" class="number">ConTEB</th><th scope="col" class="number">RealContextBench</th></tr>
+          <tr><th scope="col">Method</th><th scope="col" class="number">ConTEB</th><th scope="col" class="number">RecoBench</th></tr>
         </thead>
         <tbody>
           <tr><th scope="row">Qwen3-Embedding-4B · original text</th><td class="number">0.6483</td><td class="number">0.6373</td></tr>
@@ -407,7 +407,7 @@
         </tbody>
         </table>
       </div>
-      <p class="table-note">ConTEB averages eight tasks. RealContextBench averages five application collections and three NanoBEIR conditions. Contextual encoders supply original chunks to the reranker. Prefix-based pipelines supply the prefix and original chunk.</p>
+      <p class="table-note">ConTEB averages eight tasks. RecoBench averages five application collections and three NanoBEIR conditions. Contextual encoders supply original chunks to the reranker. Prefix-based pipelines supply the prefix and original chunk.</p>
     </section>
   </main>
 
